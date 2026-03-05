@@ -34,4 +34,16 @@ public class TestLogin extends BaseClass {
     	  Assert.assertEquals(expectedResult, actualerrormsg);  
       }
     }
+    
+    @Test
+    public void TC_01()
+    {
+    	
+    	 System.out.println("added");
+    	
+    }
+    
+    
+    
+    
 }
